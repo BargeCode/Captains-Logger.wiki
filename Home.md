@@ -1,6 +1,5 @@
 # Captains-Logger.
 
-## Where did it come from, where did it go?
 So. This app is (going to be) used on board of an inland vessel on the river Rhine. 
 Along the river there are sort of highway markers with a kilometer marker and 100 meter markers in between.
 Back in the old days you had three options. 
