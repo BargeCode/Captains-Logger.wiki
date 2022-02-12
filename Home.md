@@ -17,8 +17,8 @@ In other words; how far does the ship stick underneath the water surface.
 2. Water level on the river.
 Because its a river, the water level can rise and fall. A lot of rain in the Swiss Alpes? Expect water levels to rise.
 Or is it dry and freezing? Expect water levels to fall.
-##### high water levels mean a strong current and a lot of resistance to get up-stream. 
-##### low water levels mean a gentle current but also a tight keel clearance with the riverbed. (we have to slow down to avoid running a ground).
+* high water levels mean a strong current and a lot of resistance to get up-stream. 
+* low water levels mean a gentle current but also a tight keel clearance with the riverbed. (we have to slow down to avoid running a ground).
 
 3. RPM's 
 With a car you can set your cruise-control on a set speed. With a ship, not so much. Our speed isn't constant, our RPM's on the other hand are. By using a fixed RPM for longer periods of time, we save fuel. But due to the nature of fluid dynamics and an uneven riverbed,
